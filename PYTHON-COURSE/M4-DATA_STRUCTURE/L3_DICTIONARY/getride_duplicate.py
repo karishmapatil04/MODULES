@@ -18,5 +18,5 @@ for student_id, details in student_data.items():
 # print output line by line
 print(result)
 
-#for k, v in result.items():
-#   print(k, ":", v)
+for k, v in result.items():
+  print(k, ":", v)

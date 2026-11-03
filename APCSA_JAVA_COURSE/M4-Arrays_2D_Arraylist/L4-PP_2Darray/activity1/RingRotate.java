@@ -4,19 +4,13 @@ public class RingRotate {
 
     // Main method - Entry point of the program
     public static void main(String[] args) throws Exception {
-
         // Create a Scanner object to read input from the user
         Scanner scn = new Scanner(System.in);
-
         // Prompt the user to enter the number of rows and columns
         System.out.print("Enter the number of rows: ");
-
         int n = scn.nextInt();
-
         System.out.print("Enter the number of columns: ");
-
         int m = scn.nextInt();
-
         // Create a 2D array to store the matrix elements
         int[][] arr = new int[n][m];
 
@@ -30,16 +24,12 @@ public class RingRotate {
 
         // Prompt the user to enter the ring number (sno) and the rotation number (rno)
         System.out.print("Enter the ring number (sno): ");
-
         int sno = scn.nextInt();
-
         System.out.print("Enter the number of rotations (rno): ");
-
         int rno = scn.nextInt();
 
         // Call the ring rotation function
         ringrotate(arr, sno, rno);
-
         // Display the updated matrix
         display(arr);
     }
@@ -48,10 +38,8 @@ public class RingRotate {
     public static void ringrotate(int[][] arr, int sno, int rno) {
         // Convert the 2D ring into a 1D array
         int[] la = fill1Dfrom2D(arr, sno);
-
         // Rotate the 1D array
         rotate1D(la, rno);
-
         // Fill the 2D array back from the 1D array
         fill2Dfrom1D(arr, la, sno);
     }
@@ -77,7 +65,6 @@ public class RingRotate {
         }
 
         cmin++;
-
         for (int col = cmin; col <= cmax; col++) {
             la[idx] = arr[rmax][col];
             idx++;

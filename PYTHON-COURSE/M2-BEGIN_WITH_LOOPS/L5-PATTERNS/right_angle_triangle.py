@@ -6,5 +6,5 @@ for row in range(n):
   #inner loop to handle number of columns
     for j in range(row+1):
       #display result
-        print("* ", end="")
+        print("8 ", end="") #stays on same line
     print()
