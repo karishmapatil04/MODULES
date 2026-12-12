@@ -1,3 +1,4 @@
-prices = [10, 5, 40, "hello", 70, 100]
-marked_up = map(lambda p: p * 2, prices)
-print(list(marked_up))
+numbers = [1,2,3,4,5,6]
+
+even = [x for x in numbers if x%2==0]
+print("List of even numbers from original:", even)

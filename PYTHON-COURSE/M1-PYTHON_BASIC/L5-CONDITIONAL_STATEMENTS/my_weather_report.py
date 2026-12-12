@@ -1,8 +1,3 @@
-# ================================
-#  MY WEATHER REPORTER
-#  File: my-weather-reporter.py
-# ================================
-
 
 # PART 1 - USER INPUT
 city = input("Enter your city name: ")
@@ -40,4 +35,4 @@ now = datetime.datetime.now()
 print("City:", city)
 print("Time now:", now)
 
-print(calendar.calendar(now.year))
+print(calendar.calendar(2023))

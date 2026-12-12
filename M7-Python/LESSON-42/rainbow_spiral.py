@@ -2,7 +2,7 @@ import turtle
 t = turtle.Turtle()
 s = turtle.Screen()
 colors = ['red', 'purple', 'blue', 'green', 'orange', 'yellow'] 
-s.bgcolor('black') 
+s.bgcolor('white') 
 t.speed('fastest')
 t.hideturtle()
 while True:

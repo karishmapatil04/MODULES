@@ -19,6 +19,6 @@ print(my_set,"\n")
 num_set = set([0, 1, 3, 4, 5])
 print("Original set:")
 print(num_set)
-num_set.pop()
+
 print("After removing the first element from the said set:")
-print(num_set,"\n")
+print(num_set.pop(),"\n")

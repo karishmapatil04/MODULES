@@ -103,7 +103,7 @@ class RestaurantOrderManagement:
         original_image = tk.PhotoImage(file=r"C:\Users\samai\OneDrive\Documents\Codingal_Learn\webdev course\MODULES\PYTHON-COURSE\M7-GUI_USING_TKINTER\L5_Restaurant_Management\download.png")
         background_image = original_image.subsample(
             original_image.width() // bg_width,
-            original_image.height() // bg_height
+original_image.height() // bg_height
         )
 
         canvas.create_image(0, 0, anchor=tk.NW, image=background_image)

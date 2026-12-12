@@ -14,7 +14,8 @@ print("  total =", total, "  steps = 1")
 
 input("Loop: adds one student at a time.  Press Enter to run ")
 total = 0
-for student in range(1, n + 1):total += student
+for student in range(1, n + 1):
+    total += student
 print("  total =", total, "  steps =", n)
 
 

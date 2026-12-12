@@ -19,11 +19,11 @@ for i in range(4):
 		frame = Frame(
 			master=root,
 			relief=SUNKEN,
-			borderwidth=10
+			borderwidth=1
 		)
 		frame.grid(row=i, column=j)
 		label = Label(master=frame, text=nums[i][j], bg='#d0efff')
-		label.pack(padx=5, pady=35)
+		label.pack(padx=3, pady=3)
 
 # Start the GUI event loop
 root.mainloop()

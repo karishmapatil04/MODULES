@@ -1,5 +1,5 @@
 # parent class
-class Person(object):	
+class Person():	
 
 		# __init__ is known as the constructor		
 		def __init__(self, name, idnumber):

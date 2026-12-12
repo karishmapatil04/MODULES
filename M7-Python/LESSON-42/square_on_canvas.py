@@ -4,7 +4,7 @@ import turtle
 turtle.Screen().bgcolor("Yellow")
 
 sc = turtle.Screen()
-sc.setup(700, 700)
+sc.setup(500, 600)
 
 turtle.title("Welcome to Turtle Window")
 
@@ -12,9 +12,9 @@ turtle.title("Welcome to Turtle Window")
 board = turtle.Turtle()
 
 # creating a square
-for i in range(5):
+for i in range(2):
 	board.forward(100)
-	board.left(90)
+	board.left(120)
 
 turtle.done()
 

@@ -31,7 +31,7 @@ public class DisplayArray {
         }
 
         // Print the current element of the array
-        System.out.println(arr[idx]);
+        System.out.println(arr[idx]+"\n");
 
         // Recursive call to display the next element
         displayArr(arr, idx + 1);

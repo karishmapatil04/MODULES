@@ -1,9 +1,6 @@
 # Program to remove lines starting with any prefix
-
-file1 = open('codingal.txt',
-			'r')
-file2 = open('codingalUpdated.txt',
-			'w')
+file1 = open(r'C:\Users\samai\OneDrive\Documents\Codingal_Learn\webdev course\MODULES\M9-Spec_python\LESSON-50\codingal.txt','r')
+file2 = open(r'C:\Users\samai\OneDrive\Documents\Codingal_Learn\webdev course\MODULES\M9-Spec_python\LESSON-50\codingalUpdated.txt','w')
 
 # reading each line from original
 # text file

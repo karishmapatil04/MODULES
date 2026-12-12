@@ -4,7 +4,7 @@ from tkinter import *
 # Create window
 window = Tk()
 window.title("Event Handler")
-window.geometry("100x100")
+window.geometry("300x300")
 
 # Event Handler for Keypress
 def handle_keypress(event):

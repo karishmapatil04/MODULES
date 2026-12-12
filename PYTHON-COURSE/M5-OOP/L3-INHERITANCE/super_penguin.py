@@ -19,6 +19,7 @@ class Penguin(Bird):
         print("Penguin is ready")
 
     def whoisThis(self):
+        super().whoisThis()
         print("Penguin")
 
     def run(self):

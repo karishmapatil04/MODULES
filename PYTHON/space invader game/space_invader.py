@@ -61,7 +61,6 @@ for _i in range(num_of_enemies):
 # Bullet
 bulletImg = pygame.image.load(r"C:\Users\samai\OneDrive\Documents\Codingal_Learn\webdev course\MODULES\PYTHON\space invader game\bullet.png")
 bulletImg = pygame.transform.scale(bulletImg, (16, 24))
-playerImg
 bulletX = 0
 bulletY = PLAYER_START_Y
 bulletX_change = 0

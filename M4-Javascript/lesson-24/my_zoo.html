@@ -47,12 +47,7 @@
 
     <h1>My Zoo</h1>
     <p>Use JavaScript and the DOM to add animals to each cage!</p>
-
-    <!--
-    DOM Tree: zoo is the parent element node.
-    Zone divs are child element nodes. Animal names inside each span are text nodes.
-  -->
-    <p id="zoo-status"></p>
+    
     <div id="zoo">
         <div class="zone">Zone 1: <span id="zone1"></span></div>
         <div class="zone">Zone 2: <span id="zone2"></span></div>
@@ -61,7 +56,7 @@
     </div>
     <br>
     <button onclick="openZoo()">Open the Zoo!</button>
-
+    <p id="zoo-status"></p>
     <script>
         function openZoo() {
             /* Task 1: Add your first animal to Zone 1 */

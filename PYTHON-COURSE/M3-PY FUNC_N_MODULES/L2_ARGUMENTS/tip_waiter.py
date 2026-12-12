@@ -7,4 +7,4 @@ def total_calc(bill_amount,tip_perc):
 # specify only bill_amount
 # default value of tip percentage is used
 
-total_calc(150,20)
+total_calc(200,20)

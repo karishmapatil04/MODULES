@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class RemovePrime {
+public class Main {
 
     // Method to remove all prime numbers from the ArrayList
     public static void solution(ArrayList<Integer> al) {
@@ -33,26 +33,20 @@ public class RemovePrime {
     // Main method (entry point of the program)
     public static void main(String[] args) {
 
-        // Creating Scanner object to read input
         Scanner scan = new Scanner(System.in);
 
-        // Reading the number of elements in the ArrayList
         System.out.print("Enter the number of integers you want to input: ");
         int n = scan.nextInt();
 
-        // Creating an ArrayList to store the integers
         ArrayList<Integer> al = new ArrayList<>();
 
-        // Reading the integers into the ArrayList
         System.out.println("Enter the " + n + " integers:");
         for (int i = 0; i < n; i++) {
             al.add(scan.nextInt());
         }
 
-        // Calling the solution method to remove primes
         solution(al);
 
-        // Printing the modified list after removing primes
         System.out.println("Modified list (without primes): " + al);
     }
 }

@@ -43,22 +43,22 @@ class Football:
 
 
 # Create objects
-cricket  = Cricket("Rohit",  85)
-football = Football("Arjun", 2)
+cricketplay  = Cricket("Rohit",  85)
+footballplay = Football("Arjun", 2)
 
 # Polymorphism — same method, different behaviour
 print("=== Sports Scoreboard ===\n")
-for sport in (cricket, football):
+for sport in (cricketplay, footballplay):
     sport.info()
     sport.play()
     print()
 
 # Encapsulation — direct change does NOT work
 print("--- Direct change attempt ---")
-cricket.__score = 999
-print(f"get_score() still shows: {cricket.get_score()}")
+cricketplay.__score = 999
+print(f"get_score() still shows: {cricketplay.get_score()}")
 
 # Setter — the only safe way to update
 print("\n--- Updating scores ---")
-cricket.set_score(100)
-football.set_score(3)
+cricketplay.set_score(100)
+footballplay.set_score(3)
